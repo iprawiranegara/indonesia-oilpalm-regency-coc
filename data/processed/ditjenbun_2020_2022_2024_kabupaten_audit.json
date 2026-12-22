@@ -1,0 +1,34 @@
+{
+  "2020": {
+    "n_rows": 363,
+    "n_matched": 362,
+    "n_unmatched": 0,
+    "sum_tm_ha": 4739099,
+    "gt_tm_ha": 4739094,
+    "diff_tm_ha": 5,
+    "sum_total_ha": 6044063,
+    "gt_total_ha": 6044058,
+    "diff_total_ha": 5,
+    "sum_cpo_t": 15495432,
+    "gt_cpo_t": 15495427,
+    "diff_cpo_t": 5,
+    "diff_vs_bps_provincial_cpo_t": 2,
+    "unmatched": []
+  },
+  "2022": {
+    "n_rows": 362,
+    "n_matched": 361,
+    "n_unmatched": 0,
+    "sum_tm_ha": 4855862,
+    "gt_tm_ha": 4855852,
+    "diff_tm_ha": 10,
+    "sum_total_ha": 6213407,
+    "gt_total_ha": 6213407,
+    "diff_total_ha": 0,
+    "sum_cpo_t": 16310610,
+    "gt_cpo_t": 16310609,
+    "diff_cpo_t": 1,
+    "diff_vs_bps_provincial_cpo_t": 3,
+    "unmatched": []
+  }
+}

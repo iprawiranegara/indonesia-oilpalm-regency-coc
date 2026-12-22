@@ -1,0 +1,29 @@
+product,hs_or_series,source,price_basis,y2020_usd_t,y2021_usd_t,y2022_usd_t,y2023_usd_t,y2024_usd_t,mean_2020_2024_usd_t,vol_weighted_2020_2024_usd_t,total_5yr_export_kt
+CPO,HS 15111000 (Crude palm oil (pure 8-digit)),BPS Statistik Kelapa Sawit Indonesia 2021 T12.1 & 2023 T3.12.1 (2020-2023); Ditjenbun 2024-2026 T1.28 (2024),FOB Indonesia,661.5,1076.6,984.8,849.6,905.4,895.6,842.7,19764.6
+PKO,HS 15132110 (Crude palm kernel oil (pure 8-digit)),BPS Statistik Kelapa Sawit Indonesia 2021 T12.1 & 2023 T3.12.1 (2020-2023); Ditjenbun 2024-2026 T1.29 (2024),FOB Indonesia,809.9,1428.0,1103.6,962.3,1101.4,1081.0,960.1,536.3
+PKM,"HS 23066010+23066090 (Palm kernel meal / expeller cake (pellets + other, pure 8-digit))",BPS Statistik Kelapa Sawit Indonesia 2021 T12.2 & 2023 T3.12.2 (2020-2023); Ditjenbun 2024-2026 T1.30 (2024),FOB Indonesia,138.8,208.2,195.3,158.6,137.8,167.7,169.8,25699.0
+PKS,HS 14049091 (Palm kernel shells (pure 8-digit)),BPS Statistik Kelapa Sawit Indonesia 2021 T12.2 & 2023 T3.12.2 (2020-2023); Ditjenbun 2024-2026 T1.30 (2024),FOB Indonesia,94.5,98.2,102.7,117.7,111.2,104.9,106.1,21751.1
+RBDPO,"HS 15119020 (Refined palm oil (pure 8-digit, excludes olein/stearin; 2021 omitted; 4-yr matched window 2020, 2022-2024))","Ditjenbun 2020-2022 T1.26 (2020), Ditjenbun 2022-2024 T1.27 (2022), BPS Exim portal live 2026-12-17 (2023-2024)",FOB Indonesia,666.4,,1161.8,870.2,912.1,902.6,918.1,23055.2
+RBDPKO,"HS 15132995 (RBD palm kernel oil (pure 8-digit, excludes PK olein/stearin; 2021 omitted; 4-yr matched window 2020, 2022-2024))","Ditjenbun 2020-2022 T1.27 (2020), Ditjenbun 2022-2024 T1.28 (2022), BPS Exim portal live 2026-12-17 (2023-2024)",FOB Indonesia,761.0,,1422.8,910.5,1162.8,1064.3,1046.2,3897.2
+PFAD,HS 38231920 (Palm fatty acid distillate (pure 8-digit)),BPS Statistik Kelapa Sawit Indonesia 2021 T12.2 & 2023 T3.12.2 (2020-2023); BPS Exim portal live 2026-12-17 (2024),FOB Indonesia,607.2,946.7,980.0,738.8,789.6,812.5,828.6,7012.8
+PKFAD,HS 38231930 (Palm kernel fatty acid distillate (pure 8-digit)),BPS Statistik Kelapa Sawit Indonesia 2021 T12.2 & 2023 T3.12.2 (2020-2023); BPS Exim portal live 2026-12-17 (2024),FOB Indonesia,557.2,915.5,1091.2,718.6,873.2,831.1,824.5,502.3
+FAME,"HS 38260021+38260022 (Palm methyl ester biodiesel >=96.5% & >98% ester (pure 8-digit, excludes petroleum blends 38260090))",BPS Statistik Kelapa Sawit Indonesia 2021 T12.2 & 2023 T3.12.2 (2020-2023); BPS Exim portal live 2026-12-17 (2024),FOB Indonesia,742.8,1082.9,1064.0,938.9,1013.5,968.4,1014.3,1029.8
+Crude_Glycerine,"HS 15200010 (Crude glycerol (pure 8-digit, excludes glycerol waters/lyes 15200090))",BPS Statistik Kelapa Sawit Indonesia 2021 T12.2 & 2023 T3.12.2 (2020-2023); BPS Exim portal live 2026-12-17 (2024),FOB Indonesia,215.2,509.2,684.4,284.6,327.8,404.2,408.6,3984.1
+CPO,World Bank Palm oil (Malaysia/NW Europe CIF),World Bank Pink Sheet (2026) & Ditjenbun Table 1.32,CIF Rotterdam/NW Europe,752.0,1131.0,1276.0,886.0,963.0,1001.6,,
+PKO,World Bank Palm kernel oil (CIF Rotterdam),World Bank Pink Sheet (2026) & Ditjenbun Table 1.32,CIF Rotterdam,824.0,1533.0,1617.0,990.0,1412.0,1275.2,,
+CPO,HS 151110 (Crude palm oil),UN Comtrade Indonesia (360) Exports,FOB Indonesia,661.6,1076.6,984.8,849.6,905.4,895.6,842.7,19763.2
+CPO,HS 151110 (Crude palm oil),UN Comtrade Malaysia (458) Exports,FOB Malaysia,650.7,1052.7,1189.8,852.5,892.8,927.7,924.5,20218.1
+RBDPO,HS 151190 (Refined palm oil & fractions; composite incl. RBDPO/olein/stearin),UN Comtrade Indonesia (360) Exports,FOB Indonesia,672.5,1040.6,1130.1,871.1,929.7,928.8,936.7,104556.6
+RBDPO,HS 151190 (Refined palm oil & fractions; composite incl. RBDPO/olein/stearin),UN Comtrade Malaysia (458) Exports,FOB Malaysia,679.7,1051.1,1293.1,894.9,947.9,973.3,968.5,49262.2
+PKO,HS 151321 (Crude palm kernel oil),UN Comtrade Indonesia (360) Exports,FOB Indonesia,810.1,1428.7,1104.4,962.3,1101.4,1081.4,960.4,536.3
+PKO,HS 151321 (Crude palm kernel oil),UN Comtrade Malaysia (458) Exports,FOB Malaysia,793.5,1438.4,1556.6,910.2,1223.7,1184.5,1155.2,1702.0
+RBDPKO,HS 151329 (Refined palm kernel oil & fractions),UN Comtrade Indonesia (360) Exports,FOB Indonesia,776.2,1355.2,1535.2,939.0,1178.0,1156.8,1147.1,6669.8
+RBDPKO,HS 151329 (Refined palm kernel oil & fractions),UN Comtrade Malaysia (458) Exports,FOB Malaysia,837.7,1445.2,1713.4,1029.3,1256.2,1256.4,1256.8,1994.2
+PKM,HS 230660 (Palm kernel meal / expeller cake),UN Comtrade Indonesia (360) Exports,FOB Indonesia,138.8,208.1,195.3,158.6,137.7,167.7,169.8,25699.0
+PKM,HS 230660 (Palm kernel meal / expeller cake),UN Comtrade Malaysia (458) Exports,FOB Malaysia,121.8,149.7,164.2,156.6,136.3,145.7,145.1,11538.4
+PFAD_PKFAD_COMPOSITE_CAVEAT,HS 382319 (COMPOSITE: PFAD + PKFAD + distilled oleochemical fatty acids — NOT pure PFAD!),UN Comtrade Indonesia (360) Exports,FOB Indonesia,650.7,1000.2,1147.3,817.9,904.4,904.1,917.9,15389.7
+PFAD_PKFAD_COMPOSITE_CAVEAT,HS 382319 (COMPOSITE: PFAD + PKFAD + distilled oleochemical fatty acids — NOT pure PFAD!),UN Comtrade Malaysia (458) Exports,FOB Malaysia,676.8,1115.3,1243.8,477.4,574.5,817.6,745.6,10212.5
+Crude_Glycerine,"HS 152000 (Crude glycerol, glycerol waters & lyes)",UN Comtrade Indonesia (360) Exports,FOB Indonesia,215.3,509.5,684.2,284.6,328.2,404.4,408.6,3995.7
+Crude_Glycerine,"HS 152000 (Crude glycerol, glycerol waters & lyes)",UN Comtrade Malaysia (458) Exports,FOB Malaysia,259.4,607.3,696.6,277.5,300.7,428.3,398.0,503.2
+FAME,HS 382600 (Biodiesel and mixtures thereof),UN Comtrade Indonesia (360) Exports,FOB Indonesia,716.5,1062.2,1061.0,938.5,1013.5,958.3,1008.7,1049.2
+FAME,HS 382600 (Biodiesel and mixtures thereof),UN Comtrade Malaysia (458) Exports,FOB Malaysia,874.3,1227.3,1408.3,1048.8,1018.8,1115.5,1104.1,2678.1

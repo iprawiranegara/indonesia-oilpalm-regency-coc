@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+message: "If you use this dataset, workbook, or codebase, please cite it using the metadata below."
+title: "Indonesian Regency-Level Oil Palm Carbon Opportunity Cost (COC) Dataset"
+version: "1.0.0"
+date-released: "2026-12-19"
+repository-code: "https://github.com/iprawiranegara/indonesia-oilpalm-regency-coc"
+type: dataset
+authors:
+  - family-names: "Prawiranegara"
+    given-names: "Izzu"
+    affiliation: "World Resources Institute (WRI) Indonesia"
+keywords:
+  - carbon opportunity cost
+  - oil palm
+  - Indonesia
+  - greenhouse gas accounting
+  - GHG Protocol
+  - land sector and removals
+  - peatland emissions
+  - life cycle assessment
+  - biodiesel
+  - kabupaten
+license:
+  - MIT
+  - CC-BY-NC-4.0
+abstract: >-
+  Subnational Carbon Opportunity Cost (COC) accounting dataset and reproducible
+  calculation pipeline covering all 514 Indonesian regencies and municipalities
+  (kabupatens/kotas) across 38 provinces (253 oil-palm producing) and 11 palm-chain
+  products (FFB, CPO, PKO, PKM, exiting PKS, RBDPO, PFAD, RBDPKO, PKFAD, FAME
+  biodiesel, and crude glycerine) under four co-product allocation tracks. Implements
+  GHG Protocol Land Sector and Removals Guidance (LSRG v1.0) Chapter 8 linear
+  annualization (25-year commercial replanting cycle) alongside the Searchinger et al.
+  (2018) 4% discounting benchmark (MOESM2 Sheets 5 and 5c, t = 0..99), integrating
+  2020-2024 five-year moving-average official BPS/Ditjenbun statistics, MoEF Second
+  FREL (2022) island-specific native forest carbon stocks, The TreeMap (2026) 10 m
+  oil palm mapping, and IPCC (2014) drained organic soil oxidation factors.
+references:
+  - type: report
+    title: "Land Sector and Removals Guidance, Version 1.0"
+    authors:
+      - name: "GHG Protocol (World Resources Institute & World Business Council for Sustainable Development)"
+    year: 2026
+    url: "https://ghgprotocol.org/land-sector-and-removals-initiative"
+  - type: article
+    title: "Assessing the efficiency of changes in land use for mitigating climate change"
+    authors:
+      - family-names: "Searchinger"
+        given-names: "Timothy D."
+      - family-names: "Wirsenius"
+        given-names: "Stefan"
+      - family-names: "Beringer"
+        given-names: "Tim"
+      - family-names: "Dumas"
+        given-names: "Patrice"
+    journal: "Nature"
+    volume: 564
+    start: 249
+    end: 253
+    year: 2018
+    doi: "10.1038/s41586-018-0757-z"
+  - type: data
+    title: "Global oil palm expansion 2001-2024 (v1.1)"
+    authors:
+      - name: "The TreeMap"
+    year: 2026
+    doi: "10.5281/zenodo.20747717"

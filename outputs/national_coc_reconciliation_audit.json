@@ -1,0 +1,216 @@
+{
+  "primary_method": "Track B (GHG Protocol LSRG Ch. 8 Eq. 8.3-8.4, AnP=25 yr, empirical mineral SOC proxy 20.8 t C/ha + IPCC 2013 Wetlands drained organic soil oxidation 43.34 t CO2/ha/yr)",
+  "benchmark_method": "Track A (Searchinger et al. 2018 MOESM2 Sheets 5 & 5c exact 100-yr schedule and 4% discounting over t=0..99, mineral SOC on 1-f_peat + recurring drained organic soil oxidation)",
+  "primary_yield_window": "2020-2024 (5-year ATAP moving average)",
+  "kabupatens_total": 514,
+  "kabupatens_producing": 253,
+  "kabupatens_with_descals2024": 262,
+  "kabupatens_producing_zero_descals_centroid_fallback": 16,
+  "zero_cpo_positive_area_districts": [
+    {
+      "kabupaten_geocode": "7605",
+      "province_name": "SULAWESI BARAT",
+      "kabupaten_name": "MAJENE",
+      "total_tm_tbm_ha": 23.01
+    },
+    {
+      "kabupaten_geocode": "7306",
+      "province_name": "SULAWESI SELATAN",
+      "kabupaten_name": "GOWA",
+      "total_tm_tbm_ha": 10.9
+    },
+    {
+      "kabupaten_geocode": "7471",
+      "province_name": "SULAWESI TENGGARA",
+      "kabupaten_name": "KOTA KENDARI",
+      "total_tm_tbm_ha": 1.83
+    }
+  ],
+  "gadm_4_1_crosswalk_summary": {
+    "exact_1to1": 452,
+    "historical_parent_boundary_1to1": 15,
+    "historical_province_gid1_1to1": 26,
+    "renamed_1to1": 4,
+    "unmatched_post_gadm41_split": 17
+  },
+  "long_product_rows": 11132,
+  "statistical_reconciliation_2020_2024_5yr_ma": {
+    "master_514_cpo_t": 46040699.8,
+    "official_bps_5yr_cpo_t": 46040699.8,
+    "cpo_diff_t": 0.0,
+    "master_514_tm_ha": 12519559.6,
+    "official_bps_5yr_tm_ha": 12519559.6,
+    "tm_diff_ha": -0.0,
+    "master_514_tbm_ha": 2192316.4,
+    "official_bps_5yr_tbm_ha": 2192316.4,
+    "master_514_tm_tbm_ha": 14711876.0,
+    "master_514_tr_ha": 585846.2,
+    "master_514_planted_ha": 15297722.2
+  },
+  "national_sensitivity_summary": {
+    "tm_only_lu_coc_mtco2_yr": 426.378,
+    "tm_only_per_ha_tco2_ha_yr": 34.057,
+    "tm_only_cpo_econ_tco2e_t": 7.945,
+    "all_planted_lu_coc_mtco2_yr": 519.927,
+    "all_planted_per_ha_tco2_ha_yr": 33.987,
+    "all_planted_cpo_econ_tco2e_t": 9.688,
+    "trackA_2pct_cpo_econ_tco2e_t": 5.919,
+    "trackA_4pct_cpo_econ_tco2e_t": 8.401,
+    "trackA_6pct_cpo_econ_tco2e_t": 10.789
+  },
+  "industrial_allocation_fallbacks": [],
+  "allocation_audit": {
+    "pact_total_value_ratios": {
+      "stage1_mill_kcp": 90.3903,
+      "stage2a_cpo_refining": 24.4647,
+      "stage2b_pko_refining": 31.3683,
+      "stage3_transesterification": 23.9574
+    },
+    "economic_stage_shares": {
+      "stage1_mill_kcp": {
+        "CPO": 0.857913,
+        "PKO": 0.111671,
+        "PKM": 0.020925,
+        "PKS": 0.009491
+      },
+      "stage2a_cpo_refining": {
+        "RBDPO": 0.96073,
+        "PFAD": 0.03927
+      },
+      "stage2b_pko_refining": {
+        "RBDPKO": 0.969106,
+        "PKFAD": 0.030894
+      },
+      "stage3_transesterification": {
+        "FAME": 0.959932,
+        "Crude_Glycerine": 0.040068
+      }
+    },
+    "conservation_checks": {
+      "economic": {
+        "gate1_mill": 1.0,
+        "gate2_refinery": 1.0,
+        "gate3_biodiesel": 1.0
+      },
+      "hybrid": {
+        "gate1_mill": 1.0,
+        "gate2_refinery": 1.0,
+        "gate3_biodiesel": 1.0
+      },
+      "full_chain_energy": {
+        "gate1_mill": 1.0,
+        "gate2_refinery": 1.0,
+        "gate3_biodiesel": 1.0
+      },
+      "full_chain_mass": {
+        "gate1_mill": 1.0,
+        "gate2_refinery": 1.0,
+        "gate3_biodiesel": 1.0
+      }
+    },
+    "multipliers_ffb_eq_per_t": {
+      "economic": {
+        "FFB": 1.0,
+        "CPO": 3.953516,
+        "PKO": 4.772247,
+        "PKM": 0.740454,
+        "PKS": 0.462904,
+        "RBDPO": 3.99817,
+        "PFAD": 3.45011,
+        "RBDPKO": 4.842735,
+        "PKFAD": 3.685891,
+        "FAME": 3.83797,
+        "Crude_Glycerine": 1.601995
+      },
+      "hybrid": {
+        "FFB": 1.0,
+        "CPO": 3.953516,
+        "PKO": 4.772247,
+        "PKM": 0.740454,
+        "PKS": 0.462904,
+        "RBDPO": 3.99817,
+        "PFAD": 3.45011,
+        "RBDPKO": 4.842735,
+        "PKFAD": 3.685891,
+        "FAME": 3.832442,
+        "Crude_Glycerine": 1.657272
+      },
+      "full_chain_energy": {
+        "FFB": 1.0,
+        "CPO": 3.799168,
+        "PKO": 3.799168,
+        "PKM": 1.778421,
+        "PKS": 1.776368,
+        "RBDPO": 3.818259,
+        "PFAD": 3.818259,
+        "RBDPKO": 3.818259,
+        "PKFAD": 3.818259,
+        "FAME": 3.659989,
+        "Crude_Glycerine": 1.582698
+      },
+      "full_chain_mass": {
+        "FFB": 1.0,
+        "CPO": 3.45825,
+        "PKO": 3.45825,
+        "PKM": 3.45825,
+        "PKS": 3.45825,
+        "RBDPO": 3.475628,
+        "PFAD": 3.475628,
+        "RBDPKO": 3.475628,
+        "PKFAD": 3.475628,
+        "FAME": 3.159662,
+        "Crude_Glycerine": 3.159662
+      }
+    }
+  },
+  "national_headline_summary": {
+    "province_geocode": "00",
+    "province_name": "INDONESIA (TOTAL)",
+    "island_frel": "National",
+    "n_kabupatens": 514,
+    "n_producing_kabupatens": 253,
+    "total_tm_ha": 12519559.6,
+    "total_tbm_ha": 2192316.4,
+    "total_tr_ha": 585846.2,
+    "total_tm_tbm_ha": 14711876.0,
+    "producing_tm_tbm_ha": 14711840.3,
+    "total_planted_ha": 15297722.2,
+    "total_cpo_t": 46040699.8,
+    "total_ffb_t": 212169123.5,
+    "descals2024_total_ha": 17594344.4,
+    "descals2024_peat_ha": 2508503.6,
+    "peat_share_tm_tbm_wtd": "0.1476",
+    "yield_ffb_5yr_tm_tbm_t_ha": "14.422",
+    "yield_ffb_5yr_tm_only_t_ha": "16.947",
+    "lu_coc_trackB_25yr_biomass_dom_min_soc_mtco2_yr": "405.550",
+    "lu_coc_drained_organic_soil_ipcc_mtco2_yr": "94.119",
+    "lu_coc_trackB_25yr_primary_total_mtco2_yr": "499.668",
+    "lu_coc_trackB_25yr_sea_subsidence_peat_total_mtco2_yr": "542.688",
+    "lu_coc_trackA_4pct_ipcc_peat_total_mtco2_yr": "450.844",
+    "coc_ha_trackB_25yr_biomass_dom_min_soc_tco2_ha_yr": "27.566",
+    "coc_ha_drained_organic_soil_ipcc_tco2_ha_yr": "6.397",
+    "coc_ha_trackB_25yr_primary_total_tco2_ha_yr": "33.964",
+    "coc_ha_trackB_25yr_sea_subsidence_peat_total_tco2_ha_yr": "36.888",
+    "coc_ha_trackB_25yr_ipcc_soc0_ipcc_peat_tco2_ha_yr": "31.363",
+    "coc_ha_trackA_4pct_ipcc_peat_total_tco2_ha_yr": "30.645",
+    "coc_ha_trackA_4pct_sea_subsidence_peat_total_tco2_ha_yr": "33.569",
+    "coc_ffb_trackB_25yr_biomass_dom_min_soc_tco2e_t": "1.9114",
+    "coc_ffb_drained_organic_soil_ipcc_tco2e_t": "0.4436",
+    "coc_ffb_trackB_25yr_primary_total_tco2e_t": "2.3550",
+    "coc_ffb_trackB_25yr_sea_subsidence_peat_total_tco2e_t": "2.5578",
+    "coc_ffb_trackB_25yr_ipcc_soc0_ipcc_peat_tco2e_t": "2.1747",
+    "coc_ffb_trackB_25yr_primary_tm_only_tco2e_t": "2.0096",
+    "coc_ffb_trackA_4pct_ipcc_peat_total_tco2e_t": "2.1249",
+    "coc_ffb_trackA_4pct_sea_subsidence_peat_total_tco2e_t": "2.3277",
+    "coc_cpo_econ_tb25_primary_tco2e_t": "9.311",
+    "coc_cpo_econ_tb25_sea_subsidence_peat_tco2e_t": "10.112",
+    "coc_cpo_econ_tb25_primary_tm_only_tco2e_t": "7.945",
+    "coc_cpo_econ_ta4_ipcc_tco2e_t": "8.401",
+    "coc_cpo_energy_tb25_primary_tco2e_t": "8.947",
+    "coc_cpo_mass_tb25_primary_tco2e_t": "8.144",
+    "coc_fame_econ_tb25_primary_gco2e_mj": "244.3",
+    "coc_fame_hybrid_tb25_primary_gco2e_mj": "243.9",
+    "coc_fame_energy_tb25_primary_gco2e_mj": "233.0",
+    "coc_fame_mass_tb25_primary_gco2e_mj": "201.1"
+  }
+}

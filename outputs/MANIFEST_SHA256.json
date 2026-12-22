@@ -1,0 +1,76 @@
+{
+  "dataset": "indonesia-oilpalm-regency-coc",
+  "version": "1.0.0",
+  "verification_summary": {
+    "master_rows": 514,
+    "producing_kabupatens": 253,
+    "unique_gadm_gid2": 497,
+    "long_rows": 11132,
+    "summary_rows": 39,
+    "direct_long_max_gate_err": 5.935e-05,
+    "xlsx_sheets": 8,
+    "xlsx_formulas": 24177,
+    "xlsx_errors": 0,
+    "xlsx_missing_caches": 0,
+    "xlsx_checks_true": 27,
+    "xlsx_master_gate": true,
+    "xlsx_csv_cells_verified": 3036,
+    "xlsx_csv_max_rel_diff": 9.939e-05,
+    "xlsx_csv_max_fmj_abs": 0.0668,
+    "scanned_text_files": 35,
+    "scanned_xlsx_files": 1,
+    "scanned_xlsx_xml_members": 18
+  },
+  "files": [
+    {
+      "path": "outputs/Indonesia_OilPalm_Regency_COC_v1.xlsx",
+      "bytes": 467834,
+      "sha256": "f84918e989a46e74fc47ede68e11edb2abdfdb421f045ffca7750e9a34e4fb6a"
+    },
+    {
+      "path": "outputs/indonesia_kabupaten_514_coc_master.csv",
+      "bytes": 223477,
+      "sha256": "0379c107782cded5e108740100331799bea1397344dfc3c544395d6855b6fb6d"
+    },
+    {
+      "path": "outputs/indonesia_kabupaten_514_coc_products_long.csv",
+      "bytes": 2492690,
+      "sha256": "36eeed18f5b1da7d1337f7f05071335fe15a015e87439653b53007113b6102b8"
+    },
+    {
+      "path": "outputs/indonesia_province_38_national_coc_summary.csv",
+      "bytes": 12554,
+      "sha256": "ad9d505d3ad6bacddd932679231722742df566f7c062201e273e2b991e9f55c5"
+    },
+    {
+      "path": "outputs/national_coc_reconciliation_audit.json",
+      "bytes": 7312,
+      "sha256": "e7b8046a710164858b5f926f3e0f720f482f090834dd9aa2b31fafcc83589f1c"
+    },
+    {
+      "path": "config/parameters.yaml",
+      "bytes": 10840,
+      "sha256": "a0966a9c913f0de2c00320ddc91998969c691675cfc5f5109eeff59efcc74d5e"
+    },
+    {
+      "path": "docs/METHODOLOGY.md",
+      "bytes": 58305,
+      "sha256": "2ad7a8f50294f0692fa1c6d7dd882374964417b03f2ae7233ada3e42a6cae6e2"
+    },
+    {
+      "path": "docs/DATA_DICTIONARY.md",
+      "bytes": 19839,
+      "sha256": "9993134bfe01b756ba409122526f3c6b5ddecd7bfd86d9e56008b8240960409f"
+    },
+    {
+      "path": "docs/SOURCES_AND_PROVENANCE.md",
+      "bytes": 13155,
+      "sha256": "9ad5882064aa8bf0bae22d99bd22c27450753e6106399aa67fa4b0bc4eedab00"
+    },
+    {
+      "path": "docs/VERIFICATION_AND_AUDIT.md",
+      "bytes": 8555,
+      "sha256": "e647a3fc5c3001b38b9332236aa795a470cc4c6d40e3b33040c1a351c3427fb1"
+    }
+  ]
+}

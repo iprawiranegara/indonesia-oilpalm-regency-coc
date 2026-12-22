@@ -1,0 +1,377 @@
+{
+  "retrieved_at": "2026-12-17",
+  "records": [
+    {
+      "product": "CPO",
+      "hs_code": "15111000",
+      "hs_label": "Crude palm oil (pure 8-digit)",
+      "basis": "FOB Indonesia",
+      "source": "BPS Statistik Kelapa Sawit Indonesia 2021 T12.1 & 2023 T3.12.1 (2020-2023); Ditjenbun 2024-2026 T1.28 (2024)",
+      "years": {
+        "2020": {
+          "vol_t": 7170956.36,
+          "val_usd": 4743566753.0,
+          "usd_per_t": 661.5
+        },
+        "2021": {
+          "vol_t": 2543057.0,
+          "val_usd": 2737923000.0,
+          "usd_per_t": 1076.63
+        },
+        "2022": {
+          "vol_t": 3455677.466,
+          "val_usd": 3403088367.0,
+          "usd_per_t": 984.78
+        },
+        "2023": {
+          "vol_t": 3595946.0,
+          "val_usd": 3055134000.0,
+          "usd_per_t": 849.61
+        },
+        "2024": {
+          "vol_t": 2998919.625,
+          "val_usd": 2715235518.0,
+          "usd_per_t": 905.4
+        }
+      },
+      "n_years": 5,
+      "simple_mean_usd_t": 895.58,
+      "vol_weighted_usd_t": 842.67,
+      "total_export_kt": 19764.6
+    },
+    {
+      "product": "PKO",
+      "hs_code": "15132110",
+      "hs_label": "Crude palm kernel oil (pure 8-digit)",
+      "basis": "FOB Indonesia",
+      "source": "BPS Statistik Kelapa Sawit Indonesia 2021 T12.1 & 2023 T3.12.1 (2020-2023); Ditjenbun 2024-2026 T1.29 (2024)",
+      "years": {
+        "2020": {
+          "vol_t": 301358.0,
+          "val_usd": 244071000.0,
+          "usd_per_t": 809.9
+        },
+        "2021": {
+          "vol_t": 52678.0,
+          "val_usd": 75225000.0,
+          "usd_per_t": 1428.02
+        },
+        "2022": {
+          "vol_t": 106802.0,
+          "val_usd": 117871000.0,
+          "usd_per_t": 1103.64
+        },
+        "2023": {
+          "vol_t": 38562.0,
+          "val_usd": 37109000.0,
+          "usd_per_t": 962.32
+        },
+        "2024": {
+          "vol_t": 36855.021,
+          "val_usd": 40591005.0,
+          "usd_per_t": 1101.37
+        }
+      },
+      "n_years": 5,
+      "simple_mean_usd_t": 1081.05,
+      "vol_weighted_usd_t": 960.12,
+      "total_export_kt": 536.3
+    },
+    {
+      "product": "PKM",
+      "hs_code": "23066010+23066090",
+      "hs_label": "Palm kernel meal / expeller cake (pellets + other, pure 8-digit)",
+      "basis": "FOB Indonesia",
+      "source": "BPS Statistik Kelapa Sawit Indonesia 2021 T12.2 & 2023 T3.12.2 (2020-2023); Ditjenbun 2024-2026 T1.30 (2024)",
+      "years": {
+        "2020": {
+          "vol_t": 4786565.0,
+          "val_usd": 664604000.0,
+          "usd_per_t": 138.85
+        },
+        "2021": {
+          "vol_t": 5542656.0,
+          "val_usd": 1153687000.0,
+          "usd_per_t": 208.15
+        },
+        "2022": {
+          "vol_t": 5463376.0,
+          "val_usd": 1067160000.0,
+          "usd_per_t": 195.33
+        },
+        "2023": {
+          "vol_t": 5390689.0,
+          "val_usd": 854955000.0,
+          "usd_per_t": 158.6
+        },
+        "2024": {
+          "vol_t": 4515664.405,
+          "val_usd": 622019685.0,
+          "usd_per_t": 137.75
+        }
+      },
+      "n_years": 5,
+      "simple_mean_usd_t": 167.73,
+      "vol_weighted_usd_t": 169.75,
+      "total_export_kt": 25699.0
+    },
+    {
+      "product": "PKS",
+      "hs_code": "14049091",
+      "hs_label": "Palm kernel shells (pure 8-digit)",
+      "basis": "FOB Indonesia",
+      "source": "BPS Statistik Kelapa Sawit Indonesia 2021 T12.2 & 2023 T3.12.2 (2020-2023); Ditjenbun 2024-2026 T1.30 (2024)",
+      "years": {
+        "2020": {
+          "vol_t": 3165848.0,
+          "val_usd": 299007000.0,
+          "usd_per_t": 94.45
+        },
+        "2021": {
+          "vol_t": 3999856.0,
+          "val_usd": 392589000.0,
+          "usd_per_t": 98.15
+        },
+        "2022": {
+          "vol_t": 4608140.0,
+          "val_usd": 473228000.0,
+          "usd_per_t": 102.69
+        },
+        "2023": {
+          "vol_t": 5173381.0,
+          "val_usd": 609136000.0,
+          "usd_per_t": 117.74
+        },
+        "2024": {
+          "vol_t": 4803919.18,
+          "val_usd": 534424664.0,
+          "usd_per_t": 111.25
+        }
+      },
+      "n_years": 5,
+      "simple_mean_usd_t": 104.86,
+      "vol_weighted_usd_t": 106.13,
+      "total_export_kt": 21751.1
+    },
+    {
+      "product": "RBDPO",
+      "hs_code": "15119020",
+      "hs_label": "Refined palm oil (pure 8-digit, excludes olein/stearin; 2021 omitted; 4-yr matched window 2020, 2022-2024)",
+      "basis": "FOB Indonesia",
+      "source": "Ditjenbun 2020-2022 T1.26 (2020), Ditjenbun 2022-2024 T1.27 (2022), BPS Exim portal live 2026-12-17 (2023-2024)",
+      "years": {
+        "2020": {
+          "vol_t": 5613660.301,
+          "val_usd": 3740872284.0,
+          "usd_per_t": 666.39
+        },
+        "2021": null,
+        "2022": {
+          "vol_t": 6981076.743,
+          "val_usd": 8110548293.0,
+          "usd_per_t": 1161.79
+        },
+        "2023": {
+          "vol_t": 5364165.64603,
+          "val_usd": 4667866822.18,
+          "usd_per_t": 870.19
+        },
+        "2024": {
+          "vol_t": 5096257.83532,
+          "val_usd": 4648293405.02,
+          "usd_per_t": 912.1
+        }
+      },
+      "n_years": 4,
+      "simple_mean_usd_t": 902.62,
+      "vol_weighted_usd_t": 918.13,
+      "total_export_kt": 23055.2
+    },
+    {
+      "product": "RBDPKO",
+      "hs_code": "15132995",
+      "hs_label": "RBD palm kernel oil (pure 8-digit, excludes PK olein/stearin; 2021 omitted; 4-yr matched window 2020, 2022-2024)",
+      "basis": "FOB Indonesia",
+      "source": "Ditjenbun 2020-2022 T1.27 (2020), Ditjenbun 2022-2024 T1.28 (2022), BPS Exim portal live 2026-12-17 (2023-2024)",
+      "years": {
+        "2020": {
+          "vol_t": 1056244.619,
+          "val_usd": 803853157.0,
+          "usd_per_t": 761.05
+        },
+        "2021": null,
+        "2022": {
+          "vol_t": 867738.396,
+          "val_usd": 1234631613.0,
+          "usd_per_t": 1422.82
+        },
+        "2023": {
+          "vol_t": 1013033.46398,
+          "val_usd": 922356767.99,
+          "usd_per_t": 910.49
+        },
+        "2024": {
+          "vol_t": 960213.39785,
+          "val_usd": 1116567042.72,
+          "usd_per_t": 1162.83
+        }
+      },
+      "n_years": 4,
+      "simple_mean_usd_t": 1064.3,
+      "vol_weighted_usd_t": 1046.23,
+      "total_export_kt": 3897.2
+    },
+    {
+      "product": "PFAD",
+      "hs_code": "38231920",
+      "hs_label": "Palm fatty acid distillate (pure 8-digit)",
+      "basis": "FOB Indonesia",
+      "source": "BPS Statistik Kelapa Sawit Indonesia 2021 T12.2 & 2023 T3.12.2 (2020-2023); BPS Exim portal live 2026-12-17 (2024)",
+      "years": {
+        "2020": {
+          "vol_t": 1161902.0,
+          "val_usd": 705462000.0,
+          "usd_per_t": 607.16
+        },
+        "2021": {
+          "vol_t": 1522379.0,
+          "val_usd": 1441269000.0,
+          "usd_per_t": 946.72
+        },
+        "2022": {
+          "vol_t": 1684940.0,
+          "val_usd": 1651255000.0,
+          "usd_per_t": 980.01
+        },
+        "2023": {
+          "vol_t": 1465182.0,
+          "val_usd": 1082500000.0,
+          "usd_per_t": 738.82
+        },
+        "2024": {
+          "vol_t": 1178444.16479,
+          "val_usd": 930467997.49,
+          "usd_per_t": 789.57
+        }
+      },
+      "n_years": 5,
+      "simple_mean_usd_t": 812.46,
+      "vol_weighted_usd_t": 828.62,
+      "total_export_kt": 7012.8
+    },
+    {
+      "product": "PKFAD",
+      "hs_code": "38231930",
+      "hs_label": "Palm kernel fatty acid distillate (pure 8-digit)",
+      "basis": "FOB Indonesia",
+      "source": "BPS Statistik Kelapa Sawit Indonesia 2021 T12.2 & 2023 T3.12.2 (2020-2023); BPS Exim portal live 2026-12-17 (2024)",
+      "years": {
+        "2020": {
+          "vol_t": 97284.0,
+          "val_usd": 54207000.0,
+          "usd_per_t": 557.2
+        },
+        "2021": {
+          "vol_t": 95952.0,
+          "val_usd": 87841000.0,
+          "usd_per_t": 915.47
+        },
+        "2022": {
+          "vol_t": 91010.0,
+          "val_usd": 99309000.0,
+          "usd_per_t": 1091.19
+        },
+        "2023": {
+          "vol_t": 114143.0,
+          "val_usd": 82028000.0,
+          "usd_per_t": 718.64
+        },
+        "2024": {
+          "vol_t": 103931.9629,
+          "val_usd": 90752275.4,
+          "usd_per_t": 873.19
+        }
+      },
+      "n_years": 5,
+      "simple_mean_usd_t": 831.14,
+      "vol_weighted_usd_t": 824.45,
+      "total_export_kt": 502.3
+    },
+    {
+      "product": "FAME",
+      "hs_code": "38260021+38260022",
+      "hs_label": "Palm methyl ester biodiesel >=96.5% & >98% ester (pure 8-digit, excludes petroleum blends 38260090)",
+      "basis": "FOB Indonesia",
+      "source": "BPS Statistik Kelapa Sawit Indonesia 2021 T12.2 & 2023 T3.12.2 (2020-2023); BPS Exim portal live 2026-12-17 (2024)",
+      "years": {
+        "2020": {
+          "vol_t": 31215.0,
+          "val_usd": 23187000.0,
+          "usd_per_t": 742.82
+        },
+        "2021": {
+          "vol_t": 171442.0,
+          "val_usd": 185648000.0,
+          "usd_per_t": 1082.86
+        },
+        "2022": {
+          "vol_t": 428796.0,
+          "val_usd": 456253000.0,
+          "usd_per_t": 1064.03
+        },
+        "2023": {
+          "vol_t": 325442.81100000005,
+          "val_usd": 305566415.44,
+          "usd_per_t": 938.93
+        },
+        "2024": {
+          "vol_t": 72854.884,
+          "val_usd": 73839988.1,
+          "usd_per_t": 1013.52
+        }
+      },
+      "n_years": 5,
+      "simple_mean_usd_t": 968.43,
+      "vol_weighted_usd_t": 1014.32,
+      "total_export_kt": 1029.8
+    },
+    {
+      "product": "Crude_Glycerine",
+      "hs_code": "15200010",
+      "hs_label": "Crude glycerol (pure 8-digit, excludes glycerol waters/lyes 15200090)",
+      "basis": "FOB Indonesia",
+      "source": "BPS Statistik Kelapa Sawit Indonesia 2021 T12.2 & 2023 T3.12.2 (2020-2023); BPS Exim portal live 2026-12-17 (2024)",
+      "years": {
+        "2020": {
+          "vol_t": 671159.0,
+          "val_usd": 144428000.0,
+          "usd_per_t": 215.19
+        },
+        "2021": {
+          "vol_t": 790419.0,
+          "val_usd": 402461000.0,
+          "usd_per_t": 509.17
+        },
+        "2022": {
+          "vol_t": 813448.0,
+          "val_usd": 556707000.0,
+          "usd_per_t": 684.38
+        },
+        "2023": {
+          "vol_t": 832239.16766,
+          "val_usd": 236823840.4,
+          "usd_per_t": 284.56
+        },
+        "2024": {
+          "vol_t": 876801.34751,
+          "val_usd": 287430715.75,
+          "usd_per_t": 327.82
+        }
+      },
+      "n_years": 5,
+      "simple_mean_usd_t": 404.23,
+      "vol_weighted_usd_t": 408.59,
+      "total_export_kt": 3984.1
+    }
+  ]
+}

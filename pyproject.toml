@@ -1,0 +1,24 @@
+[project]
+name = "indonesia-oilpalm-regency-coc"
+version = "1.0.0"
+description = "Indonesian regency-level (514-kabupaten) oil palm Carbon Opportunity Cost (COC) dataset and reproducible calculation pipeline"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Izzu Prawiranegara" }
+]
+dependencies = [
+    "pyyaml>=6.0",
+    "openpyxl>=3.1.2",
+]
+
+[project.optional-dependencies]
+spatial = [
+    "geopandas>=0.14",
+    "numpy>=1.26",
+    "gdal>=3.8",
+]
+
+[tool.uv]
+package = false

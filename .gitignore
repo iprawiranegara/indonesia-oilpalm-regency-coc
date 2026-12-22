@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Large third-party raw GIS rasters/vectors and source PDFs (not redistributed)
+data/raw/
+raw_inputs/
+
+# Scratch / temporary build artifacts
+.tmp/
+tmp/
+*.tmp
+~$*.xlsx
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

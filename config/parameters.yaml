@@ -1,0 +1,159 @@
+# Indonesian Regency-Level Oil Palm Carbon Opportunity Cost (COC) — Parameter Registry (v1.0.0)
+# Every value records its unit, external source, table/cell/page, and scope.
+# Released 2026-12-18.
+
+constants:
+  co2_to_c: 3.6666666666666665  # 44 / 12 molecular weight ratio
+
+accounting_framework:
+  primary_method: "track_b_lsrg_25yr"        # GHG Protocol LSRG v1.0 Ch. 8 linear annualization (AnP = 25 yr oil palm replanting cycle)
+  benchmark_method: "track_a_searchinger_4pct"  # Searchinger et al. (2018) MOESM2 Sheets 5 & 5c exact 100-yr schedule & 4% discounting (t=0..99)
+  primary_yield_window: "2020-2024"          # 5-yr post-reconciliation ATAP moving average (matched to 2020-2024 BPS FOB prices & export-floor PKS)
+  comparator_yield_windows:
+    - "2022-2024"                            # 3-yr moving average (LSRG Ch. 8 Eq. 8.4 minimum recommended span)
+    - "2024"                                 # Single-year 2024 ATAP comparator
+  primary_area_denominator: "TM+TBM"         # LSRG-compliant productive + rotational immature establishment area (excludes damaged/non-productive TTM/TR)
+  ipcc_pool_labels:                          # IPCC 2006/2019 Vol. 4 Ch. 1 Table 1.1 & Ch. 2 Eq. 2.24-2.26; IPCC 2013 Wetlands Ch. 2
+    pool_1: "Biomass + DOM + mineral SOC"
+    pool_2: "Drained organic soil (peat)"
+    total: "Total COC"
+
+track_b_lsrg_frel:
+  # PRIMARY METHOD: GHG Protocol LSRG v1.0 Ch. 8 Eq. 8.3-8.4
+  #   Pool 1 (Biomass + DOM + mineral SOC): annualized linearly over AnP = 25 yr; mineral SOC applies only to mineral-soil fraction (1 - f_peat)
+  #   Pool 2 (Drained organic soil / peat): recurring annual oxidation flux weighted by f_peat, NEVER divided by AnP
+  annualization_years:
+    base: 25                         # Oil palm commercial replanting lifespan (IPCC 2019 Vol. 4 Ch. 5 Table 5.3; LSRG Ch. 7-8)
+    short: 20                        # IPCC default transition / LSRG LCL recommendation (Ch 8)
+    long: 30                         # Waite et al. (2026) WRI COC Tool v1.0 long option
+  c_prod_full_pool_tc_ha: 60.0       # Matched AGB+BGB+DOM boundary (Searchinger 2018 MOESM2 E179)
+  c_prod_ipcc_agb_only_tc_ha: 30.0   # Sensitivity only: IPCC 2019 Vol 4 Ch 5 Table 5.3 (AGB only, ±41%)
+  mineral_soc_loss_tc_ha:
+    empirical_40pct_lac_0_30cm: 20.8       # Explicit proxy: 40% loss (0.6 +/- 0.1 remaining fraction fitted for top 10 cm in van Straaten et al. 2015, Fig. S6; corroborated by Finstad et al. 2020) extrapolated to IPCC (2019: Vol. 4 Ch. 2 Table 2.3) 0-30 cm tropical wet LAC reference stock (52 t C/ha)
+    ipcc_t1_zero: 0.0                # Sensitivity: zero mineral SOC loss assumption (IPCC 2019 Vol. 4 Ch. 5 Table 5.5 gives F_LU = 1.01 for tropical wet perennial tree crops; treated as zero loss credit here)
+  moef_frel_2022_primary_tc_ha:      # Source: MoEF (2022) 2nd FREL Appendix D (AGB+BGB+DOM)
+    Sumatra:
+      primary_dryland: 239.1859
+      primary_swamp: 236.1736
+    Kalimantan:
+      primary_dryland: 228.7771
+      primary_swamp: 189.3269
+    Sulawesi:
+      primary_dryland: 174.2917
+      primary_swamp: 165.2249        # FREL Sulawesi swamp=0; fallback to Indonesia Avg Primary Swamp if peat occurs
+    Papua:
+      primary_dryland: 188.5328
+      primary_swamp: 147.9981
+    Maluku:
+      primary_dryland: 166.9719
+      primary_swamp: 165.2249
+    Java:
+      primary_dryland: 244.2080
+      primary_swamp: 165.2249
+    Bali_Nusa_Tenggara:
+      primary_dryland: 196.8779
+      primary_swamp: 165.2249
+
+track_a_searchinger_2018:
+  # BENCHMARK METHOD: Searchinger et al. (2018), Nature 564:249-253; MOESM2_ESM.xlsx Sheets 2, 5, 5c
+  # Uses the exact published 100-year release schedules from MOESM2 Sheet 5c (B15:CW15 biomass; B23:CW23 soil),
+  # discounted over t = 0..99 and divided by sum((1+d)^(-t), t=0..99) matching Sheet 5 cells D68:G68.
+  # Mineral SOC loss (-25% of top 1 m EDfig4) is weighted by mineral-soil fraction (1 - f_peat) so drained peatland
+  # carries drained organic soil oxidation without double-counting mineral SOC loss.
+  source: "Searchinger et al. (2018), Nature 564:249-253; MOESM2_ESM.xlsx Sheets 2, 5, 5c"
+  schedule_csv: "searchinger_2018_moesm2_5c_decay_schedule.csv"
+  c_prod_oil_palm_tc_ha: 60.0        # MOESM2 Sheet 5, cell E179 (Mg C/ha, all vegetation pools)
+  mineral_soc_loss_fraction: 0.25    # MOESM2 Sheet 5, cell H86 (-25% of top 1 m native soil C, mineral soils only)
+  horizon_years: 100                 # MOESM2 Sheet 5, cell E31 (t = 0..99; Sheet 5c cols B..CW)
+  discount_rates:
+    base: 0.04                       # MOESM2 Sheet 5, cell E30 (PV biomass D68=0.836993565, PV soil E68=0.809523816, denom=25.485198957)
+    low: 0.02                        # MOESM1 Table S3
+    high: 0.06                       # MOESM1 Table S3
+  tropical_forest_decay:             # MOESM2 Sheet 5c, row 3 metadata (actual schedules in B15:CW15 & B23:CW23)
+    agb_litter_share: 0.835820895522388
+    bgb_root_share: 0.164179104477612
+    agb_burnt_yr0_share: 0.52
+    agb_decay_rate_yr: 0.167
+    root_decay_rate_yr: 0.04
+    soil_decay_rate_yr: 0.17
+  global_benchmarks_4pct:            # MOESM2 Sheet 2, rows 54, 85, 86, 97; Main ED Table 1
+    ffb_biomass_min_soc_kgco2_kg: 1.63810273737306
+    ffb_drained_organic_soil_kgco2e_kg: 0.535430860273973
+    ffb_total_kgco2e_kg: 2.17353359764704
+    cpo_biomass_min_soc_kgco2_kg: 6.99351868801249
+    cpo_drained_organic_soil_kgco2e_kg: 2.28590407795152
+    cpo_total_kgco2e_kg: 9.27942276596401
+    pko_total_kgco2e_kg: 9.27942276596401
+    pkm_total_kgco2e_kg: 4.34456434844117
+    fame_total_gco2e_mj: 250.0       # Main ED Table 1 (192 biomass+mineral SOC + 60 drained organic soils, rounded to 250)
+
+peat_oxidation_factors_tco2_ha_yr:
+  # Ongoing annual oxidation flux per drained organic soil (peat) hectare (recurring annual flux; NEVER divided by AnP)
+  ipcc_2013_wetlands_co2_plus_doc: 43.34   # Primary IPCC Tier 1: IPCC 2013 Wetlands Suppl. Ch 2 Table 2.1 (11.0 tC/ha/yr on-site CO2) + Table 2.2 (0.82 tC/ha/yr off-site DOC) * 44/12
+  sea_subsidence_co2_only: 63.15           # High-oxidation subsidence comparator (used as total drained-peat flux without separate DOC addition as a modelling assumption): unweighted mean of 14 published SEA oil-palm peat subsidence carbon-loss estimates (17.2227 t C/ha/yr * 44/12 = 63.15 t CO2/ha/yr; range 29.87-119.0): DID & LAWOO 1996 (2) and Maswar 2011 PhD thesis (1) via Couwenberg & Hooijer 2013 Table 3, Othman et al. 2011 Tables 5-9 (5), Couwenberg & Hooijer 2013 Table 3 (2), and Hooijer et al. 2012 Table 2 (4 overlapping measured 0-18/18 yr and calculated 0-25/0-50 yr horizons)
+
+co_product_allocation:
+  # Governing standards: GHG Protocol LSRS v1.1 §6.3, ISO 14044/14067, WBCSD PACT v3.0 §3.3.1.4.
+  primary_track: "economic"
+  tracks:
+    - economic            # Recommended default: economic allocation at all 4 processing boundaries (PACT v3.0 total-value ratio >5:1 at every boundary)
+    - hybrid              # Economic at Mill/KCP & Refineries -> Energy LHV at Transesterification (FAME + Crude Glycerine)
+    - full_chain_energy   # Energy LHV across all 4 boundaries (biofuel-framework comparator)
+    - full_chain_mass     # Mass across all 4 boundaries (physical sensitivity comparator)
+
+  # Stage 1: Mill + KCP exiting commercialized co-products per 1.000 t FFB
+  # Internal boiler fuel (100% mesocarp fibre ~120 kg/t FFB + internally burned PKS) stays inside the mill boundary (0 allocated COC).
+  mill_kcp_exiting_per_ffb:
+    oer_cpo: 0.217                   # t CPO / t FFB (Indonesian national mill benchmark; verified within 1.0% of BPS 2025 ATAP official implied OER = 47,236,624 / 219,884,298 = 0.21482)
+    pko: 0.0234                      # t PKO / t FFB (Searchinger MOESM2 Sheet 6 E117; 45% of 52 kg/t kernel)
+    pkm: 0.02826                     # t PKM / t FFB (Searchinger MOESM2 Sheet 6 E118; ~54% of 52 kg/t kernel)
+    pks_exiting_export_floor: 0.0205036  # t PKS / t FFB (export-verified floor: 21,751,144.18 t BPS HS 14049091 exports / 230,203,494 t Ditjenbun T1.1 CPO [2020-2024] * 0.217 OER)
+    pks_sensitivity_ceiling: 0.050   # t PKS / t FFB (engineering surplus upper bound per Choo et al. 2011 / GIZ 2021; sensitivity disclosure only)
+    pks_empirical_basis:
+      bps_hs14049091_2020_2024_t: 21751144.18
+      ditjenbun_t1_1_cpo_2020_2024_t: 230203494.0
+      pks_to_cpo_ratio: 0.0944865944
+      atap_2025_national_oer_check: 0.214824874
+
+  # Stage 2a & 2b: Physical refining mass balances (per 1.000 t crude oil input; 0.005 t moisture/gum loss)
+  refining_mass_balance:
+    rbdpo_per_cpo: 0.950
+    pfad_per_cpo: 0.045
+    rbdpko_per_pko: 0.955
+    pkfad_per_pko: 0.040
+
+  # Stage 3: Transesterification mass balance (per 1.000 t RBDPO + ~0.10 t fossil methanol; methanol carries 0 land COC)
+  transesterification_mass_balance:
+    fame_per_rbdpo: 1.000
+    glycerine_per_rbdpo: 0.100
+
+  # Lower Heating Values (MJ / kg, as-received / exiting)
+  lhv_mj_per_kg:
+    cpo: 37.0                        # JRC Edwards et al. (2019) Table 217 / EU RED II
+    pko: 37.0                        # JRC Edwards et al. (2019) Table 217
+    pkm: 17.32                       # Searchinger MOESM2 exact oil/meal ratio (37.0 / 2.13587); compare JRC 2019 16.4 MJ/kg @ 10% m.c.
+    pks: 17.3                        # JRC Edwards et al. (2019) Table 217 (10% moisture; compare GIZ 2021 Table 8: 17.93 MJ/kg @ 15% m.c.)
+    rbdpo: 37.0                      # Refined palm oil LHV (MJ/kg)
+    pfad: 37.0                       # Palm fatty acid distillate LHV (MJ/kg)
+    rbdpko: 37.0                     # Refined palm kernel oil LHV (MJ/kg)
+    pkfad: 37.0                      # Palm kernel fatty acid distillate LHV (MJ/kg)
+    fame: 37.0                       # EU RED II Annex III FAME biodiesel LHV (37.0 MJ/kg)
+    crude_glycerine: 16.0            # EU RED II / BioGrace crude glycerine LHV (16.0 MJ/kg)
+
+  # Matched-window pure 8-digit BPS FOB Indonesia export unit values (USD / t, unweighted multi-year annual mean)
+  # Source archive: data/processed/bps_8digit_palm_fob_2020_2024.json (BPS Export Bulletins 2020-2024 + Ditjenbun 2024-2026 + BPS Exim portal)
+  bps_fob_prices_usd_per_t:
+    stage1_mill_kcp_2020_2024:       # Matched 5-year window (2020-2024); PACT total-value ratio = 90.39:1
+      cpo: 895.584
+      pko: 1081.050
+      pkm: 167.734
+      pks: 104.861
+    stage2a_cpo_refining_2020_2022_2024:  # Matched 4-year window (2020, 2022-2024; 2021 omitted for pure 15119020); PACT ratio = 24.46:1
+      rbdpo: 902.620
+      pfad: 778.891
+    stage2b_pko_refining_2020_2022_2024:  # Matched 4-year window (2020, 2022-2024; 2021 omitted for pure 15132995); PACT ratio = 31.37:1
+      rbdpko: 1064.298
+      pkfad: 810.056
+    stage3_transesterification_2020_2024: # Matched 5-year window (2020-2024); PACT ratio = 23.96:1
+      fame: 968.427
+      crude_glycerine: 404.228
